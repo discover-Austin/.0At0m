@@ -1,0 +1,65 @@
+# =============================================================================
+# CODEOWNERS - Define who owns what in this repository
+# =============================================================================
+# Each line is a file pattern followed by one or more owners.
+# Order matters; the last matching pattern takes precedence.
+#
+# Documentation: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Default Owners (for everything not matched below)
+# -----------------------------------------------------------------------------
+# TODO: Replace with actual GitHub usernames or teams
+* @discover-Austin
+
+# -----------------------------------------------------------------------------
+# Documentation
+# -----------------------------------------------------------------------------
+*.md @discover-Austin
+docs/ @discover-Austin
+README.md @discover-Austin
+
+# -----------------------------------------------------------------------------
+# Security-sensitive files (require security team review)
+# -----------------------------------------------------------------------------
+SECURITY.md @discover-Austin
+.github/workflows/ @discover-Austin
+.pre-commit-config.yaml @discover-Austin
+
+# -----------------------------------------------------------------------------
+# Infrastructure
+# -----------------------------------------------------------------------------
+# Dockerfile* @discover-Austin
+# docker-compose*.yml @discover-Austin
+# infra/ @discover-Austin
+# .terraform/ @discover-Austin
+# *.tf @discover-Austin
+
+# -----------------------------------------------------------------------------
+# CI/CD Configuration
+# -----------------------------------------------------------------------------
+.github/ @discover-Austin
+
+# -----------------------------------------------------------------------------
+# Configuration Files
+# -----------------------------------------------------------------------------
+.gitignore @discover-Austin
+.editorconfig @discover-Austin
+# package.json @discover-Austin
+# tsconfig.json @discover-Austin
+
+# -----------------------------------------------------------------------------
+# Source Code by Domain (uncomment and customize as needed)
+# -----------------------------------------------------------------------------
+# src/api/ @api-team
+# src/auth/ @security-team
+# src/database/ @database-team
+# src/frontend/ @frontend-team
+
+# -----------------------------------------------------------------------------
+# Tests
+# -----------------------------------------------------------------------------
+# tests/ @qa-team
+# *.test.* @qa-team
+# *.spec.* @qa-team

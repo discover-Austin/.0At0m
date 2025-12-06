@@ -1,0 +1,218 @@
+# =============================================================================
+# EditorConfig - Consistent coding styles across editors and IDEs
+# https://editorconfig.org
+# =============================================================================
+
+# Top-most EditorConfig file
+root = true
+
+# -----------------------------------------------------------------------------
+# Default settings for all files
+# -----------------------------------------------------------------------------
+[*]
+indent_style = space
+indent_size = 2
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+max_line_length = 100
+
+# -----------------------------------------------------------------------------
+# Language-specific overrides
+# -----------------------------------------------------------------------------
+
+# Python - PEP 8 style
+[*.py]
+indent_size = 4
+max_line_length = 88
+
+# Python type stubs
+[*.pyi]
+indent_size = 4
+
+# Go - gofmt standard
+[*.go]
+indent_style = tab
+indent_size = 4
+
+# Rust
+[*.rs]
+indent_size = 4
+max_line_length = 100
+
+# Java/Kotlin
+[*.{java,kt,kts}]
+indent_size = 4
+
+# C/C++
+[*.{c,cpp,h,hpp,cc}]
+indent_size = 4
+
+# C#
+[*.cs]
+indent_size = 4
+
+# Shell scripts
+[*.{sh,bash,zsh}]
+indent_size = 2
+
+# PowerShell
+[*.{ps1,psm1,psd1}]
+indent_size = 4
+
+# -----------------------------------------------------------------------------
+# Web technologies
+# -----------------------------------------------------------------------------
+
+# JavaScript/TypeScript
+[*.{js,jsx,ts,tsx,mjs,cjs}]
+indent_size = 2
+max_line_length = 100
+
+# JSON files
+[*.json]
+indent_size = 2
+
+# JSON with comments (VS Code config files)
+[*.jsonc]
+indent_size = 2
+
+# YAML
+[*.{yml,yaml}]
+indent_size = 2
+
+# CSS/SCSS/LESS
+[*.{css,scss,sass,less}]
+indent_size = 2
+
+# HTML
+[*.{html,htm}]
+indent_size = 2
+
+# Vue/Svelte components
+[*.{vue,svelte}]
+indent_size = 2
+
+# GraphQL
+[*.{graphql,gql}]
+indent_size = 2
+
+# -----------------------------------------------------------------------------
+# Configuration files
+# -----------------------------------------------------------------------------
+
+# Makefile MUST use tabs
+[Makefile]
+indent_style = tab
+
+# GNU Make include files
+[*.mk]
+indent_style = tab
+
+# CMake
+[CMakeLists.txt]
+indent_size = 2
+
+[*.cmake]
+indent_size = 2
+
+# Docker
+[Dockerfile*]
+indent_size = 2
+
+[docker-compose*.{yml,yaml}]
+indent_size = 2
+
+# Terraform
+[*.tf]
+indent_size = 2
+
+[*.tfvars]
+indent_size = 2
+
+# Kubernetes
+[*.{k8s.yml,k8s.yaml}]
+indent_size = 2
+
+# Helm
+[templates/*.yaml]
+indent_size = 2
+
+# Ansible
+[*.ansible.yml]
+indent_size = 2
+
+# GitHub Actions
+[.github/workflows/*.yml]
+indent_size = 2
+
+# -----------------------------------------------------------------------------
+# Documentation
+# -----------------------------------------------------------------------------
+
+# Markdown - preserve trailing whitespace for line breaks
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
+
+# reStructuredText
+[*.rst]
+indent_size = 3
+max_line_length = 79
+
+# AsciiDoc
+[*.adoc]
+max_line_length = off
+
+# -----------------------------------------------------------------------------
+# Data files
+# -----------------------------------------------------------------------------
+
+# XML
+[*.xml]
+indent_size = 2
+
+# SVG
+[*.svg]
+indent_size = 2
+
+# TOML
+[*.toml]
+indent_size = 2
+
+# INI files
+[*.ini]
+indent_size = 2
+
+# Properties files
+[*.properties]
+indent_size = 2
+
+# CSV (no specific formatting needed)
+[*.csv]
+insert_final_newline = false
+
+# -----------------------------------------------------------------------------
+# Generated/Vendor files - minimal processing
+# -----------------------------------------------------------------------------
+
+# Minified files - don't modify
+[*.min.*]
+indent_style = ignore
+indent_size = ignore
+insert_final_newline = ignore
+
+# Lock files - don't modify
+[{package-lock.json,yarn.lock,pnpm-lock.yaml}]
+indent_style = ignore
+indent_size = ignore
+
+# Vendor directories (match patterns that might slip through .gitignore)
+[**/vendor/**]
+indent_style = ignore
+indent_size = ignore
+
+[**/node_modules/**]
+indent_style = ignore
+indent_size = ignore

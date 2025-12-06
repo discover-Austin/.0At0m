@@ -1,0 +1,304 @@
+# =============================================================================
+# .0At0m Project - .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# SECURITY - CRITICAL: Secrets and Credentials
+# -----------------------------------------------------------------------------
+# Environment files
+.env
+.env.*
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+*.env
+
+# Credential files
+*credentials*
+*secrets*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+*.gpg
+*.asc
+
+# Cloud provider credentials
+.aws/
+.azure/
+.gcloud/
+credentials.json
+service-account*.json
+google-credentials.json
+aws-credentials
+kubeconfig
+.kube/config
+
+# API keys and tokens
+*.token
+*_token
+*_key
+api_key*
+auth_token*
+
+# Local configuration overrides
+config/local.*
+config/secrets.*
+*.local.json
+*.local.yaml
+*.local.yml
+
+# -----------------------------------------------------------------------------
+# Dependencies
+# -----------------------------------------------------------------------------
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env/
+ENV/
+.eggs/
+*.egg-info/
+*.egg
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Go
+/vendor/
+go.work
+
+# Rust
+/target/
+Cargo.lock
+
+# Java/Gradle/Maven
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+target/
+.mvn/
+
+# Ruby
+*.gem
+.bundle/
+vendor/bundle
+Gemfile.lock
+
+# PHP
+vendor/
+composer.lock
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+packages/
+
+# -----------------------------------------------------------------------------
+# Build Outputs
+# -----------------------------------------------------------------------------
+dist/
+build/
+out/
+output/
+.next/
+.nuxt/
+.output/
+.cache/
+*.min.js
+*.min.css
+*.bundle.js
+*.bundle.css
+
+# -----------------------------------------------------------------------------
+# IDE and Editor Files
+# -----------------------------------------------------------------------------
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.#*
+*.elc
+auto-save-list
+
+# TextMate
+*.tmproj
+*.tmproject
+tmtags
+
+# -----------------------------------------------------------------------------
+# Operating System Files
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# -----------------------------------------------------------------------------
+# Testing and Coverage
+# -----------------------------------------------------------------------------
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+.nyc_output/
+*.lcov
+.pytest_cache/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+junit*.xml
+
+# -----------------------------------------------------------------------------
+# Logging and Debugging
+# -----------------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+debug/
+*.pid
+*.seed
+*.pid.lock
+
+# -----------------------------------------------------------------------------
+# Documentation Builds
+# -----------------------------------------------------------------------------
+docs/_build/
+site/
+.docusaurus/
+.storybook-out/
+
+# -----------------------------------------------------------------------------
+# Temporary Files
+# -----------------------------------------------------------------------------
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# -----------------------------------------------------------------------------
+# Container and Infrastructure
+# -----------------------------------------------------------------------------
+# Docker
+.docker/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfvars
+!*.tfvars.example
+
+# Kubernetes
+*.kubeconfig
+
+# Helm
+charts/*.tgz
+
+# -----------------------------------------------------------------------------
+# Miscellaneous
+# -----------------------------------------------------------------------------
+# Lock files (uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Large files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Profiling
+*.prof
+*.pprof
