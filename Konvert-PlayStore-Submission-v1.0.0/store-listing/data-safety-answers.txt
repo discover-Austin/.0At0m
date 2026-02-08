@@ -1,0 +1,38 @@
+Google Play Data Safety Answers
+================================
+
+OVERVIEW:
+Konvert is a fully offline unit converter. It does not collect, transmit, or share any data.
+
+DATA COLLECTION:
+Q: Does your app collect or share any of the required user data types?
+A: No
+
+Q: Is all of the user data collected by your app encrypted in transit?
+A: N/A — No data is transmitted.
+
+Q: Do you provide a way for users to request that their data is deleted?
+A: N/A — No data is collected. Local preferences can be cleared by uninstalling the app or clearing app data in Android settings.
+
+DATA TYPES:
+- Personal info: Not collected
+- Financial info: Not collected
+- Health and fitness: Not collected
+- Messages: Not collected
+- Photos and videos: Not collected
+- Audio files: Not collected
+- Files and docs: Not collected
+- Calendar: Not collected
+- Contacts: Not collected
+- App activity: Not collected
+- Web browsing: Not collected
+- App info and performance: Not collected
+- Device or other IDs: Not collected
+- Location: Not collected
+
+SECURITY:
+- Data encrypted in transit: N/A (no network)
+- Data deletion: Users can clear app data or uninstall
+
+NOTES:
+The app stores user preferences (theme selection, last-used category, favorite conversions) locally on-device using Android Jetpack DataStore. This data is never transmitted off-device.

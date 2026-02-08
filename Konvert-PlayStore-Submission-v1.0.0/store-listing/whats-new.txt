@@ -1,0 +1,8 @@
+Initial release of Konvert!
+
+• 8 conversion categories: Length, Weight, Temperature, Volume, Speed, Area, Time, Data
+• 50+ units supported
+• Favorite conversions
+• Light and dark themes
+• Material You dynamic colors
+• Completely offline, private, and free

@@ -1,0 +1,31 @@
+Konvert is a fast, beautiful unit converter that works completely offline. No accounts, no ads, no tracking.
+
+CONVERT ANYTHING
+• Length — millimeters, centimeters, meters, kilometers, inches, feet, yards, miles
+• Weight — milligrams, grams, kilograms, ounces, pounds, metric tons
+• Temperature — Celsius, Fahrenheit, Kelvin
+• Volume — milliliters, liters, teaspoons, tablespoons, fluid ounces, cups, pints, quarts, gallons
+• Speed — meters/sec, km/h, mph, knots
+• Area — mm², cm², m², km², in², ft², acres, hectares
+• Time — milliseconds, seconds, minutes, hours, days, weeks
+• Data — bits, bytes, KB, MB, GB, TB
+
+DESIGNED FOR SPEED
+Tap a category, enter a number, see your result instantly. Swap units with one tap. Copy results to clipboard.
+
+SAVE YOUR FAVORITES
+Bookmark the conversions you use most for quick access.
+
+PRIVATE BY DESIGN
+• No accounts required
+• No analytics or tracking
+• No ads
+• No internet connection needed
+• All data stays on your device
+
+BEAUTIFUL INTERFACE
+• Material 3 design with Material You dynamic colors
+• Light and dark themes
+• Clean, intuitive layout
+
+Konvert is free to use with no limitations. Your privacy is respected — always.

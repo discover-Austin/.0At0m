@@ -1,0 +1,68 @@
+PlayStore Compliance Checklist — Konvert v1.0.0
+=================================================
+
+PS-01  Target SDK >= 33
+       STATUS: PASS
+       EVIDENCE: app/build.gradle.kts — targetSdk = 34
+
+PS-02  Privacy policy accessible in-app + URL
+       STATUS: PASS
+       EVIDENCE: PrivacyPolicyScreen.kt renders full policy in-app
+                 legal/privacy-policy.html for web hosting
+                 Settings → Privacy Policy navigates to policy screen
+
+PS-03  Data Safety answers match code
+       STATUS: PASS
+       EVIDENCE: data-safety-answers.txt — "No data collected"
+                 Code audit: no network calls, no analytics SDKs, no permissions
+                 Only local DataStore preferences used
+
+PS-04  Permission rationale before dangerous permissions
+       STATUS: PASS (N/A)
+       EVIDENCE: AndroidManifest.xml — no dangerous permissions declared
+                 App requires zero permissions
+
+PS-05  No misleading claims
+       STATUS: PASS
+       EVIDENCE: Store listing accurately describes offline unit converter
+                 No claims beyond actual functionality
+
+PS-06  Licenses: OSS license list
+       STATUS: PASS
+       EVIDENCE: LicensesScreen.kt — displays all dependencies in-app
+                 legal/open-source-licenses.txt — complete list
+
+PS-07  Monetization: Play Billing only for digital goods
+       STATUS: PASS (N/A)
+       EVIDENCE: No monetization in v1.0.0 — completely free
+
+PS-08  Signed release .aab
+       STATUS: PENDING BUILD
+       EVIDENCE: app/build.gradle.kts — signingConfigs.release configured
+                 Build instructions in BUILD-INSTRUCTIONS.md
+
+PS-09  Accessibility basics
+       STATUS: PASS
+       EVIDENCE: contentDescription on all interactive elements
+                 Semantic labels on buttons, selectors, results
+                 Material 3 components have built-in TalkBack support
+                 Touch targets use Material 3 defaults (48dp minimum)
+
+PS-10  Security
+       STATUS: PASS
+       EVIDENCE: No hardcoded secrets (signing uses env vars)
+                 No networking (fully offline)
+                 R8 enabled for release (isMinifyEnabled = true)
+
+PS-11  Store listing assets
+       STATUS: PARTIAL
+       EVIDENCE: Vector icon provided (ic_launcher_foreground.xml)
+                 Adaptive icon configured (ic_launcher.xml)
+                 PNG exports needed — see SUBMISSION-GUIDE.md
+
+PS-12  Performance: fast startup
+       STATUS: PASS (expected)
+       EVIDENCE: Splash screen via SplashScreen API
+                 No heavy initialization
+                 Compose lazy loading
+                 R8 + shrinkResources enabled

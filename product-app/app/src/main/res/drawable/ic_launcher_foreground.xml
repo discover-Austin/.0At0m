@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Swap arrows icon representing unit conversion -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,46L28,36L38,26L38,33L58,33L58,39L38,39L38,46Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,62L80,72L70,82L70,75L50,75L50,69L70,69L70,62Z" />
+    <!-- Equals sign -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M40,50L68,50L68,53L40,53Z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M40,55L68,55L68,58L40,58Z" />
+</vector>
