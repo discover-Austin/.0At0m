@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Konvert</string>
+
+    <!-- Main Screen -->
+    <string name="enter_value">Enter value</string>
+    <string name="from_unit">From</string>
+    <string name="to_unit">To</string>
+    <string name="invalid_number">Please enter a valid number</string>
+    <string name="result_copied">Result copied to clipboard</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">Convert anything, instantly.</string>
+    <string name="onboarding_description">Length, weight, temperature, volume, speed, area, time, and data — all offline, all private, all free.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="system_default">System default</string>
+    <string name="light_mode">Light</string>
+    <string name="dark_mode">Dark</string>
+    <string name="about">About</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="open_source_licenses">Open Source Licenses</string>
+    <string name="version">Version</string>
+
+    <!-- Data Practices -->
+    <string name="data_practices_title">Data Practices</string>
+    <string name="data_practices_body">Konvert does not collect, transmit, or share any personal data. All preferences are stored locally on your device. No accounts, no analytics, no tracking.</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_intro">Last updated: February 2026\n\nKonvert is committed to protecting your privacy. This policy explains what data the app handles and how.</string>
+    <string name="privacy_data_title">Data Collection</string>
+    <string name="privacy_data_body">Konvert does not collect any personal data. The app operates entirely offline and does not communicate with any servers.</string>
+    <string name="privacy_storage_title">Local Storage</string>
+    <string name="privacy_storage_body">Konvert stores your preferences (selected theme, last-used category, favorite conversions) locally on your device using Android DataStore. This data never leaves your device.</string>
+    <string name="privacy_sharing_title">Data Sharing</string>
+    <string name="privacy_sharing_body">Konvert does not share any data with third parties. There are no analytics, no advertising SDKs, and no tracking of any kind.</string>
+    <string name="privacy_permissions_title">Permissions</string>
+    <string name="privacy_permissions_body">Konvert requires no special permissions. The app does not access your camera, microphone, contacts, location, or any other sensitive device features.</string>
+    <string name="privacy_contact_title">Contact</string>
+    <string name="privacy_contact_body">If you have questions about this privacy policy, please contact us at: konvert.app.support@gmail.com</string>
+
+    <!-- Licenses -->
+    <string name="licenses_intro">Konvert is built with the following open source libraries. We are grateful to their authors and contributors.</string>
+</resources>

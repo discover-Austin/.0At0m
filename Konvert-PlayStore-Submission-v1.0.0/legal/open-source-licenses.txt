@@ -1,0 +1,59 @@
+Open Source Licenses
+====================
+
+Konvert uses the following open source libraries:
+
+1. Jetpack Compose
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://developer.android.com/jetpack/compose
+
+2. Material Design 3 (Material You)
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://m3.material.io/
+
+3. AndroidX Core KTX
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://developer.android.com/kotlin/ktx
+
+4. AndroidX Lifecycle
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://developer.android.com/jetpack/androidx/releases/lifecycle
+
+5. AndroidX Navigation Compose
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://developer.android.com/jetpack/compose/navigation
+
+6. AndroidX DataStore Preferences
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://developer.android.com/jetpack/androidx/releases/datastore
+
+7. Dagger Hilt
+   Copyright: Google LLC
+   License: Apache License 2.0
+   URL: https://dagger.dev/hilt/
+
+8. Kotlin Coroutines
+   Copyright: JetBrains s.r.o.
+   License: Apache License 2.0
+   URL: https://github.com/Kotlin/kotlinx.coroutines
+
+9. Kotlin Standard Library
+   Copyright: JetBrains s.r.o.
+   License: Apache License 2.0
+   URL: https://kotlinlang.org/
+
+10. AndroidX Splash Screen
+    Copyright: Google LLC
+    License: Apache License 2.0
+    URL: https://developer.android.com/develop/ui/views/launch/splash-screen
+
+---
+
+Apache License 2.0
+Full text: https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,28 @@
+IARC Content Rating Questionnaire Answers
+==========================================
+
+1. Does the app contain violence?
+   No
+
+2. Does the app contain sexual content or nudity?
+   No
+
+3. Does the app involve gambling or real-money transactions?
+   No
+
+4. Does the app allow user-generated content or social interaction?
+   No
+
+5. Does the app share user location?
+   No
+
+6. Does the app contain references to drugs, alcohol, or tobacco?
+   No
+
+7. Does the app contain profanity or crude humor?
+   No
+
+8. Does the app contain controlled substances references?
+   No
+
+Expected Rating: Everyone / PEGI 3 / USK 0
